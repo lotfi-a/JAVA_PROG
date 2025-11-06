@@ -1,0 +1,5 @@
+{
+  "HUMAN": ["Arthur", "Elena", "Marcus", "Sophie"],
+  "OGRE": ["Grog", "Thok", "Murg", "Krug"],
+  "UNDEAD": ["Mortis", "Bane", "Vex", "Neroth"]
+}
